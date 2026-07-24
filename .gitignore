@@ -1,0 +1,5 @@
+nao-rag-env/
+neuro_db/
+__pycache__/
+*.pyc
+*.wav
